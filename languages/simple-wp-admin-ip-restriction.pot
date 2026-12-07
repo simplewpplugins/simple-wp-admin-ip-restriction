@@ -1,0 +1,71 @@
+# Copyright (C) 2026 Simple Plugins
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Simple WP Admin IP Restriction 1.2.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/simple-wp-admin-ip-restriction\n"
+"POT-Creation-Date: 2026-12-07T09:07:09+00:00\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: simple-wp-admin-ip-restriction\n"
+
+#: includes/class-access-control.php:45
+msgid "Access to the administration area is not permitted from your IP address."
+msgstr ""
+
+#: includes/class-access-control.php:46
+msgid "Forbidden"
+msgstr ""
+
+#: includes/class-settings.php:56
+msgid "An invalid IP address was entered. No changes were saved."
+msgstr ""
+
+#: includes/class-settings.php:67
+msgid "Keep your current IP address in the list while restriction is enabled. No changes were saved."
+msgstr ""
+
+#: includes/class-settings.php:81 includes/class-settings.php:82
+msgid "Admin IP Restriction"
+msgstr ""
+
+#: includes/class-settings.php:101
+msgid "Settings"
+msgstr ""
+
+#: templates/admin-settings.php:20
+msgid "Status:"
+msgstr ""
+
+#: templates/admin-settings.php:21
+msgid "Enabled"
+msgstr ""
+
+#: templates/admin-settings.php:21
+msgid "Disabled"
+msgstr ""
+
+#: templates/admin-settings.php:24
+msgid "Current IP address:"
+msgstr ""
+
+#: templates/admin-settings.php:25
+msgid "Unavailable"
+msgstr ""
+
+#: templates/admin-settings.php:27
+msgid "Save your allowed IP addresses before enabling restriction in wp-config.php."
+msgstr ""
+
+#: templates/admin-settings.php:29
+msgid "Set the constant to false or remove it to disable enforcement."
+msgstr ""
+
+#: templates/admin-settings.php:36
+msgid "Allowed IP addresses"
+msgstr ""
+
+#: templates/admin-settings.php:40
+msgid "Enter one IPv4 or IPv6 address per line. Exact addresses only. An empty list blocks all admin access when enabled."
+msgstr ""

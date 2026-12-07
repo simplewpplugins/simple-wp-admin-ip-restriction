@@ -1,0 +1,13 @@
+/.git
+/.github
+/.wordpress-org
+/vendor
+/node_modules
+.distignore
+.gitattributes
+.gitignore
+.editorconfig
+README.md
+composer.json
+composer.lock
+phpcs.xml.dist
